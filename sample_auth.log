@@ -1,0 +1,18 @@
+Dec 20 14:01:02 server sshd[1101]: Accepted password for luke from 192.168.1.20 port 51001 ssh2
+Dec 20 14:03:11 server sshd[1102]: Failed password for root from 203.0.113.7 port 51234 ssh2
+Dec 20 14:03:14 server sshd[1103]: Failed password for root from 203.0.113.7 port 51235 ssh2
+Dec 20 14:03:17 server sshd[1104]: Failed password for invalid user admin from 203.0.113.7 port 51236 ssh2
+Dec 20 14:03:20 server sshd[1105]: Failed password for invalid user admin from 203.0.113.7 port 51237 ssh2
+Dec 20 14:03:23 server sshd[1106]: Failed password for root from 203.0.113.7 port 51238 ssh2
+Dec 20 14:03:26 server sshd[1107]: Failed password for root from 203.0.113.7 port 51239 ssh2
+Dec 20 14:03:31 server sshd[1108]: Accepted password for root from 203.0.113.7 port 51240 ssh2
+Dec 20 14:05:44 server sshd[1110]: Failed password for luke from 198.51.100.23 port 51300 ssh2
+Dec 20 14:05:49 server sshd[1111]: Failed password for luke from 198.51.100.23 port 51301 ssh2
+Dec 20 14:06:02 server sshd[1112]: Accepted password for luke from 198.51.100.23 port 51302 ssh2
+Dec 20 14:07:15 server sshd[1113]: Failed password for invalid user oracle from 203.0.113.99 port 51400 ssh2
+Dec 20 14:07:18 server sshd[1114]: Failed password for invalid user oracle from 203.0.113.99 port 51401 ssh2
+Dec 20 14:07:21 server sshd[1115]: Failed password for invalid user postgres from 203.0.113.99 port 51402 ssh2
+Dec 20 14:07:24 server sshd[1116]: Failed password for invalid user postgres from 203.0.113.99 port 51403 ssh2
+Dec 20 14:07:27 server sshd[1117]: Failed password for invalid user test from 203.0.113.99 port 51404 ssh2
+Dec 20 14:07:30 server sshd[1118]: Failed password for invalid user test from 203.0.113.99 port 51405 ssh2
+Dec 20 14:09:00 server cron[1200]: (root) CMD (/usr/bin/backup.sh)
